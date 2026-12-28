@@ -26,6 +26,8 @@ val result = controller.openForResult<Choice> { /* ... close(choice) ... */ }
 
 ## Install
 
+The library is not on Maven Central yet, so these coordinates do not resolve. After the first release, add:
+
 ```kotlin
 // settings.gradle.kts — mavenCentral() in dependencyResolutionManagement
 
